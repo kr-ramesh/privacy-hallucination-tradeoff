@@ -1,0 +1,5 @@
+# Tested with Python 3.11.11 and the versions below (conda env dp-train).
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+matplotlib>=3.10
